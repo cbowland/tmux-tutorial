@@ -40,11 +40,6 @@ You need **tmux 3.2 or newer**. The config uses `pane-border-lines`, which older
 Save this as `~/.tmux.conf`:
 
 ```bash {filename="~/.tmux.conf"}
-# --- prefix -------------------------------------------------
-unbind C-b                 # drop the default prefix
-set -g prefix C-a          # Ctrl+a is closer to home row
-bind C-a send-prefix       # press Ctrl+a twice to send a literal Ctrl+a
-
 # --- usability ----------------------------------------------
 set -g mouse on            # click panes, drag borders, scroll natively
 set -g history-limit 10000 # keep more scrollback than the default 2000
@@ -96,7 +91,6 @@ set -g pane-active-border-style "fg=brightblack"
 
 | Section | In one line |
 |---|---|
-| **prefix** | The "command key" moves from `Ctrl+b` to `Ctrl+a`, which is easier to reach. Pressing `Ctrl+a` twice sends a real `Ctrl+a` to the shell (jump to start of line). |
 | **usability** | The mouse works, scrollback is longer, and windows and panes are numbered from **1**, so the numbers match the number row on your keyboard. |
 | **copy mode** | Scrolling and selecting use vi keys (`h j k l`, `/` to search). `prefix v` enters copy mode. |
 | **saner splits** | `prefix \|` splits side by side and `prefix -` splits top and bottom. The key looks like the line it draws, and the new pane opens in the same directory. |
@@ -106,7 +100,7 @@ set -g pane-active-border-style "fg=brightblack"
 | **pane borders** | Thin, muted lines. Active and inactive borders look the same, so the layout stays calm. |
 
 {{< callout type="info" >}}
-**Coming from default tmux?** Other docs use `Ctrl+b` as the prefix, `prefix "` for a top/bottom split, and `prefix %` for a side-by-side split. With this config, replace those with `Ctrl+a`, `prefix -`, and `prefix |`. Everything else in other docs still applies.
+**Reading other tmux docs?** They use the same `Ctrl+b` prefix as this tutorial. The main difference is splits: other docs use `prefix "` for a top/bottom split and `prefix %` for a side-by-side split. With this config you can use `prefix -` and `prefix |` instead (the defaults still work too). Everything else in other docs still applies.
 {{< /callout >}}
 
 ## Load it and check it works
@@ -127,7 +121,7 @@ You should see a **black bar** at the bottom with ` 1:zsh ` (or `1:bash`) in rev
 
 ### Test the prefix
 
-Press `Ctrl+a`, let go, then press `|`. The screen should split side by side. Press `Ctrl+a` then `-` and the right-hand pane splits top and bottom.
+Press `Ctrl+b`, let go, then press `|`. The screen should split side by side. Press `Ctrl+b` then `-` and the right-hand pane splits top and bottom.
 
 ### Test reload
 
@@ -153,8 +147,8 @@ From a plain shell: start `tmux`, make one `|` split and one `-` split, press `p
 
 ### Feel the double-tap
 
-At a shell prompt in any tmux pane, run `cat -v`, then press `Ctrl+a Ctrl+a`. You should see `^A` appear: the first `Ctrl+a` was the prefix, and the second one was passed through to the program by `send-prefix`. Press `Ctrl+c` to exit `cat`.
+At a shell prompt in any tmux pane, run `cat -v`, then press `Ctrl+b Ctrl+b`. You should see `^B` appear: the first `Ctrl+b` was the prefix, and the second one was passed through to the program by tmux's default `send-prefix` binding. Press `Ctrl+c` to exit `cat`.
 
-(With emacs-style shell keys, the default in bash and zsh, you can also type `echo hello` at the prompt and press `Ctrl+a Ctrl+a`; the cursor jumps to the start of the line. With vi-style keys (`set -o vi` or `bindkey -v`), the shell just inserts a literal `^A` instead. That's expected, and it shows the key still got through.)
+(With emacs-style shell keys, the default in bash and zsh, you can also type `echo hello` at the prompt and press `Ctrl+b Ctrl+b`; the cursor moves back one character. Shells using vi-style keys (`set -o vi` or `bindkey -v`) may do something different, which is why `cat -v` is the reliable test.)
 
 {{% /steps %}}

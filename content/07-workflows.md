@@ -84,7 +84,7 @@ tmux new -A -s job      # same command: you land right back in it
 ```
 
 {{< callout type="warning" >}}
-**Nested tmux.** If you run tmux locally *and* on the server, `Ctrl+a` goes to the **outer** (local) tmux. Press **`Ctrl+a Ctrl+a`** to send the prefix to the inner (remote) tmux, e.g. `Ctrl+a Ctrl+a d` detaches the remote session. That's the `bind C-a send-prefix` line in your config at work. (The remote server needs the same prefix for this to work; if it uses the default, press `Ctrl+b` for the remote instead.)
+**Nested tmux.** If you run tmux locally *and* on the server, `Ctrl+b` goes to the **outer** (local) tmux. Press **`Ctrl+b Ctrl+b`** to send the prefix to the inner (remote) tmux, e.g. `Ctrl+b Ctrl+b d` detaches the remote session. That's tmux's default `send-prefix` binding at work. (If the remote server uses a different prefix, press that prefix for the remote instead.)
 {{< /callout >}}
 
 ## Scenario 4: Find it in the scrollback and copy it

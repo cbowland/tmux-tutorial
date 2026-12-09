@@ -23,7 +23,7 @@ By the end you should be able to manage several projects at once, each in its ow
 4. **Drill for a week.** The drills chapter has short, timed rounds. Repeat them for a few days and the keys become automatic.
 
 {{< callout type="info" >}}
-**Notation.** `prefix` means *press and release `Ctrl+a`, then press the next key*. So `prefix c` means "Ctrl+a, let go, then c". Don't hold Ctrl down for the second key unless the tutorial says so.
+**Notation.** `prefix` means *press and release `Ctrl+b`, then press the next key*. So `prefix c` means "Ctrl+b, let go, then c". Don't hold Ctrl down for the second key unless the tutorial says so.
 {{< /callout >}}
 
 ## Chapters

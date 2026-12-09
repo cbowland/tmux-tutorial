@@ -1,6 +1,6 @@
 # tmux: From Zero to Muscle Memory
 
-A hands-on tmux tutorial for complete beginners and for people who have tried tmux once or twice but never made it a habit. It starts by loading a small `~/.tmux.conf` (prefix `Ctrl+a`, `|` and `-` splits, mouse on, vi copy mode, windows and panes numbered from 1). The rest builds muscle memory for daily work across several sessions, windows, and panes. Every chapter ends with a practice exercise, and the drills chapter has timed rounds and a 7-day plan. Tested with tmux 3.8.
+A hands-on tmux tutorial for complete beginners and for people who have tried tmux once or twice but never made it a habit. It starts by loading a small `~/.tmux.conf` (default `Ctrl+b` prefix, `|` and `-` splits, mouse on, vi copy mode, windows and panes numbered from 1). The rest builds muscle memory for daily work across several sessions, windows, and panes. Every chapter ends with a practice exercise, and the drills chapter has timed rounds and a 7-day plan. Tested with tmux 3.8.
 
 Built with [Hugo](https://gohugo.io/) and the
 [tutorial-template](https://github.com/cbowland/tutorial-template) theme module.

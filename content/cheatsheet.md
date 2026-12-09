@@ -4,7 +4,7 @@ weight: 9
 numbered: false
 ---
 
-`prefix` = press and release **`Ctrl+a`**, then the key. Keys marked ★ come from your config; everything else is a tmux default.
+`prefix` = press and release **`Ctrl+b`**, then the key. Keys marked ★ come from your config; everything else is a tmux default.
 
 ## Sessions
 
@@ -79,7 +79,7 @@ numbered: false
 | Key | Action |
 |---|---|
 | `prefix r` | reload `~/.tmux.conf` ★ |
-| `prefix Ctrl+a` | send a literal `Ctrl+a` (start of line, or the prefix to a nested tmux) ★ |
+| `prefix Ctrl+b` | send a literal `Ctrl+b` (e.g. the prefix to a nested tmux) |
 | `prefix :` | tmux command prompt |
 | `prefix ?` | list all key bindings |
 | `prefix /` then a key | describe one key |
@@ -88,7 +88,6 @@ numbered: false
 
 | Default tmux | Your config |
 |---|---|
-| `Ctrl+b` | `Ctrl+a` |
 | `prefix %` | `prefix \|` |
 | `prefix "` | `prefix -` |
 | window 0 | window 1 |

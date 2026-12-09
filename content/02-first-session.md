@@ -89,9 +89,9 @@ tmux a -t practice
 
 ## The prefix habit
 
-Every tmux command starts with `Ctrl+a`. Two habits to build now:
+Every tmux command starts with `Ctrl+b`. Two habits to build now:
 
-1. **Press, then release.** `Ctrl+a`, let go, *then* the command key. You don't need to rush; tmux waits for the second key.
+1. **Press, then release.** `Ctrl+b`, let go, *then* the command key. You don't need to rush; tmux waits for the second key.
 2. **Mistakes are cheap.** If you hit the prefix by accident, press `Esc` or any unbound key and nothing happens.
 
 {{< callout type="info" >}}
